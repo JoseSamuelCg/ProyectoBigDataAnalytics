@@ -1,0 +1,1 @@
+[{"estado_maquina":"Parada","velocidad":0,"timestamp":"2025-08-15 14:48:14","registro_40098":{"value":0.0,"description":"Concentración de Peroxido de Hidrogeno (%)"},"registro_40099":{"value":0.0,"description":"Concentración de Soda Caustica(%)"},"lote":"2508012000"}]

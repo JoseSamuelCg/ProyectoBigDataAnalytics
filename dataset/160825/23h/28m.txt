@@ -1,0 +1,1 @@
+[{"estado_maquina":"En espera","velocidad":3,"timestamp":"2025-08-16 23:28:59"}]

@@ -1,0 +1,1 @@
+[{"estado_maquina":"Parada","velocidad":0,"timestamp":"2025-08-17 02:01:48"},{"estado_maquina":"Parada","velocidad":0,"timestamp":"2025-08-17 02:01:53"},{"estado_maquina":"Parada","velocidad":0,"timestamp":"2025-08-17 02:01:58"}]

@@ -1,0 +1,1 @@
+[{"ubicacion":"Lima","maquina":"Pad Steam","estado_maquina":"En espera","velocidad":7,"timestamp":"2025-10-17 23:42:10","lote":"2510008900, 2510009700, 251000920"}]

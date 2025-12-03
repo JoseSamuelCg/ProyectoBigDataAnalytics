@@ -1,0 +1,1 @@
+[{"ubicacion":"Lima","maquina":"Pad Steam","estado_maquina":"Parada","velocidad":0,"timestamp":"2025-10-16 17:44:34","registro_40098":{"value":0.0,"description":"Concentración de Peroxido de Hidrogeno (%)"},"registro_40099":{"value":0.0,"description":"Concentración de Soda Caustica(%)"},"lote":"251000670"}]

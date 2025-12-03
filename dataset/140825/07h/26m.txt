@@ -1,0 +1,1 @@
+[{"estado_maquina":"En espera","velocidad":23,"timestamp":"2025-08-14 07:26:53","lote":"2508009800"},{"estado_maquina":"En espera","velocidad":9,"timestamp":"2025-08-14 07:26:58","lote":"2508009800"}]

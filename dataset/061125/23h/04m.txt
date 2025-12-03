@@ -1,0 +1,1 @@
+[{"ubicacion":"Lima","maquina":"Pad Steam","estado_maquina":"En preparacion","velocidad":0,"timestamp":"2025-11-06 23:04:58","control_signal":true,"manual_signal":false,"enclavamiento_activo":false,"concatenado":"100","estado_avanzado":true,"lote":"2511001600, 251100060","articulo":"7070A56"}]
